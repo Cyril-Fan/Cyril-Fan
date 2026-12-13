@@ -24,41 +24,6 @@
   ],
   "calendar": [
     {
-      "date": "2025-12-07",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0,
-      "level": 0
-    },
-    {
       "date": "2025-12-14",
       "count": 0,
       "level": 0
@@ -1877,8 +1842,13 @@
       "date": "2026-12-12",
       "count": 1,
       "level": 1
+    },
+    {
+      "date": "2026-12-13",
+      "count": 0,
+      "level": 0
     }
   ],
-  "updated": "2026-12-12 07:54",
+  "updated": "2026-12-13 10:14",
   "snake_calendar_hash": "5979c817c1dac90ac442c9931e670fb7f59282092170e4a3a7b26326cd835a6a"
 }
