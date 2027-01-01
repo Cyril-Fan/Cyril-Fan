@@ -5,7 +5,7 @@
 - 🎓 I'm an undergraduate student in **Software Engineering at Jilin University**.
 - 🧠 I'm interested in **deep learning, multimodal large language models, and AI agents**.
 - 🔬 I enjoy exploring AI through research and hands-on projects.
-- 🌐 Visit my homepage: **[cyril-fan.top](https://cyril-fan.top/)**
+- 🌐 Visit my homepage: **[cyril-fan.top](https://cyril-fan.top/en/)**
 
 ---
 
